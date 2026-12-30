@@ -15,6 +15,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -24,6 +25,7 @@ safe-outputs:
       - site/content/github-info.md
     reviewers: [mona]
     draft: false
+model-routing: false
 ---
 
 # Update GitHub Info
@@ -33,6 +35,7 @@ Use web-fetch to read both:
 
 - https://github.blog/latest/
 - https://github.blog/changelog/
+- https://awesome-copilot.github.com/workflows/
 
 Select recent, verifiable updates that are useful to developers learning GitHub.
 Preserve the page's existing structure and useful content; keep summaries short
