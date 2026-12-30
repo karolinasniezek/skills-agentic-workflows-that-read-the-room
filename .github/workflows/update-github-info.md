@@ -18,7 +18,6 @@ network:
     - awesome-copilot.github.com
 engine:
   id: copilot
-  copilot-sdk: true
 safe-outputs:
   create-pull-request:
     allowed-files:
